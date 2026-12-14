@@ -1,0 +1,535 @@
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&display=swap');
+
+html {
+    display: block;
+}
+
+body {
+    display: block;
+    background-color: #211c13;
+    color: #ab8743;
+    font-family: Alan Sans;
+    margin: 0;
+}
+
+.alan-sans {
+    font-family: "Alan Sans", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+div {
+    display: block;
+}
+
+.arriere-plan {
+    position: fixed;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    background-repeat: no-repeat;
+}
+
+.accueil {
+    background-image: url(../../assets/img/01-temple.png);
+}
+
+.entree {
+    background-image: url(../../assets/img/02-entree.png);
+}
+
+.statues {
+    background-image: url(../../assets/img/03-statues.png);
+}
+
+.passage {
+    background-image: url(../../assets/img/04-passage.png);
+    filter: brightness(0.1);
+}
+
+.equation {
+    background-image: url(../../assets/img/05-equation.png);
+}
+
+.pont {
+    background-image: url(../../assets/img/06-pont.png);
+}
+
+.tombeau {
+    background-image: url(../../assets/img/07-tombeau.png);
+}
+
+.victoire {
+    background-image: url(../../assets/img/victoire.png);
+}
+
+.mort {
+    background-image: url(../../assets/img/mort.png);
+}
+
+.mort-entree {
+    background-image: url(../../assets/img/mort.png);
+}
+
+.mort-pont {
+    background-image: url(../../assets/img/mort-pont.png);
+}
+
+#interrupteur {
+    display: none;
+}
+
+#interrupteur:checked~.passage {
+    filter: brightness(1.5);
+}
+
+.choix-code {
+    display: block;
+    text-align: center;
+    margin-top: 1vw;
+}
+
+.bloc {
+    background-color: rgba(56, 50, 44, 0.85);
+    border: 2px solid #2e2e2e;
+    border-radius: 7.5px;
+    position: fixed;
+    padding: 2.5vw;
+    margin: auto;
+    width: 85%;
+    max-width: 24vw;
+    text-align: center;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 25vh;
+    min-height: 20vh;
+    padding-bottom: 1.5vw;
+}
+
+.bloc-accueil {
+    top: 30vh;
+    bottom: auto;
+    height: auto;
+}
+
+.bloc-equation {
+    top: auto;
+    bottom: 3vh;
+    padding: 1vw 2.5vw;
+    min-height: 0;
+    height: auto;
+}
+
+.bloc-pont {
+    left: 4.5%;
+    right: auto;
+    top: 10vh;
+    bottom: auto;
+    height: auto;
+}
+
+.bloc-tombeau {
+    top: 3vh;
+    bottom: auto;
+    max-width: 40vw;
+    height: auto;
+}
+
+.bloc-tombeau form {
+    position: relative;
+}
+
+.majuscule {
+    position: absolute;
+    top: 30%;
+    left: 67%;
+    font-size: 0.8vw;
+}
+
+.bloc-victoire {
+    top: 3vh;
+    bottom: auto;
+    left: 0;
+    right: 0;
+    margin: auto;
+    height: auto;
+}
+
+h1 {
+    color: #cfa860;
+    border-bottom: 1.5px solid #2e2e2e;
+    padding-bottom: 0.8vw;
+    font-size: 1.7vw;
+}
+
+p {
+    line-height: 1.75;
+    font-size: 0.9vw;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #cfa860;
+    color: #211c13;
+    padding: 0.5vw 1vw;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 0.9vw;
+    cursor: pointer;
+    margin-top: 1vw;
+    margin-bottom: 0;
+    text-decoration: none;
+    border: none;
+    font-family: Alan Sans;
+}
+
+.symbole {
+    position: fixed;
+    width: 8%;
+    height: 16%;
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+}
+
+.symbole:hover {
+    background-color: rgba(255, 200, 100, 0.15);
+    border-radius: 5px;
+}
+
+.statue:hover {
+    background-color: transparent;
+}
+
+/* Boutons symboles */
+
+/* Première rangée */
+
+.oeil {
+    top: 0%;
+    left: 16%;
+    height: 10%;
+}
+
+.triforce {
+    top: 0%;
+    left: 26%;
+    height: 12%;
+}
+
+.insecte {
+    top: 12%;
+    left: 14.5%;
+}
+
+.fleur {
+    top: 14%;
+    left: 25.5%;
+}
+
+.chat {
+    top: 32%;
+    left: 13%;
+    width: 9%;
+    height: 19%;
+}
+
+.croix {
+    top: 32%;
+    left: 25%;
+    width: 9%;
+    height: 21%;
+}
+
+.vague {
+    top: 53%;
+    left: 12.5%;
+    width: 9%;
+    height: 18%;
+}
+
+.batons {
+    top: 55%;
+    left: 24.5%;
+    width: 9%;
+    height: 18%;
+}
+
+.soleil {
+    top: 75%;
+    left: 12%;
+    width: 9%;
+    height: 19%;
+}
+
+.oiseau {
+    top: 75%;
+    left: 24.5%;
+    width: 9%;
+    height: 18%;
+}
+
+/* Deuxième rangée */
+
+.anubis {
+    top: 3%;
+    left: 68.5%;
+}
+
+.tour {
+    top: 4%;
+    left: 77.5%;
+}
+
+.oeil02 {
+    top: 20%;
+    left: 69%;
+}
+
+.cobra {
+    top: 21%;
+    left: 79%;
+}
+
+.balance {
+    top: 38%;
+    left: 69.5%;
+}
+
+.plume {
+    top: 38%;
+    left: 79%;
+}
+
+.tete {
+    top: 56%;
+    left: 69.5%;
+}
+
+.etoile {
+    top: 56%;
+    left: 80%;
+}
+
+.lune {
+    top: 75%;
+    left: 70.5%;
+    height: 18%;
+}
+
+.sablier {
+    top: 76%;
+    left: 81%;
+}
+
+/* Boutons des statues */
+
+.serpent {
+    top: 28%;
+    left: 1.5%;
+    width: 14.5%;
+    height: 33%;
+}
+
+.chacal {
+    top: 33%;
+    left: 20.5%;
+    width: 12%;
+    height: 24%;
+}
+
+.scarabee {
+    top: 39.5%;
+    left: 66.5%;
+    width: 11%;
+    height: 18%;
+}
+
+.faucon {
+    top: 27%;
+    left: 83.5%;
+    width: 15%;
+    height: 34%;
+}
+
+.choix-code .btn {
+    background-color: transparent;
+    color: #cfa860;
+    border: 2px solid #cfa860;
+    margin-left: 0.5vw;
+    margin-right: 0.5vw;
+}
+
+.choix-code .btn:hover {
+    background-color: #cfa860;
+    color: #211c13;
+}
+
+.carreau {
+    position: fixed;
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+}
+
+.carreau:hover {
+    background-color: rgba(255, 200, 100, 0.15);
+    border-radius: 5px;
+}
+
+/* Première rangée */
+
+.carreau01 {
+    top: 57%;
+    left: 39.5%;
+    width: 6.8%;
+    height: 12%;
+}
+
+.carreau02 {
+    top: 57%;
+    left: 46.8%;
+    width: 6.5%;
+    height: 12%;
+}
+
+.carreau03 {
+    top: 57%;
+    left: 53.7%;
+    width: 6.8%;
+    height: 12%;
+}
+
+/* Deuxième rangée */
+
+.carreau04 {
+    top: 43.7%;
+    left: 40%;
+    width: 6.5%;
+    height: 10.8%;
+}
+
+.carreau05 {
+    top: 43.7%;
+    left: 46.9%;
+    width: 6.2%;
+    height: 10.8%;
+}
+
+.carreau06 {
+    top: 43.7%;
+    left: 53.4%;
+    width: 6.5%;
+    height: 10.8%;
+}
+
+/* troisième rangée*/
+
+.carreau07 {
+    top: 31%;
+    left: 40.5%;
+    width: 6.1%;
+    height: 9.8%;
+}
+
+.carreau08 {
+    top: 31%;
+    left: 47.1%;
+    width: 5.9%;
+    height: 9.8%;
+}
+
+.carreau09 {
+    top: 31%;
+    left: 53.3%;
+    width: 6.1%;
+    height: 9.8%;
+}
+
+/* quatrième rangée */
+
+.carreau10 {
+    top: 19%;
+    left: 41%;
+    width: 5.8%;
+    height: 9%;
+}
+
+.carreau11 {
+    top: 19%;
+    left: 47.2%;
+    width: 5.5%;
+    height: 9%;
+}
+
+.carreau12 {
+    top: 19%;
+    left: 53.2%;
+    width: 5.8%;
+    height: 9%;
+}
+
+#pas01,
+#pas02,
+#pas03,
+#pas04 {
+    display: none;
+}
+
+/* premier pas */
+
+#pas01:checked~.rangee01 .carreau02 {
+    background-color: rgba(0, 255, 0, 0.3);
+}
+
+/* deuxieme pas */
+
+#pas02:checked~.rangee02 .carreau05 {
+    background-color: rgba(0, 255, 0, 0.3);
+}
+
+/* troisième pas */
+
+#pas03:checked~.rangee03 .carreau07 {
+    background-color: rgba(0, 255, 0, 0.3);
+}
+
+#pas04:checked~.rangee04 .carreau12 {
+    background-color: rgba(0, 255, 0, 0.3);
+}
+
+.btn-pont {
+    display: none;
+    position: fixed;
+    top: 5%;
+    left: 0;
+    right: 0;
+    margin: auto;
+    width: 10vw;
+    text-align: center;
+}
+
+#pas01:checked~#pas02:checked~#pas03:checked~#pas04:checked~.btn-pont {
+    display: block;
+}
+
+.champ-code {
+    background-color: #211c13;
+    color: #cfa860;
+    border: 2px solid #cfa860;
+    border-radius: 5px;
+    padding: 0.5vw 1vw;
+    font-family: Alan Sans;
+    font-size: 0.9vw;
+    text-align: center;
+}
+
+.champ-code:focus {
+    box-shadow: 0 0 10px #cfa860;
+}
